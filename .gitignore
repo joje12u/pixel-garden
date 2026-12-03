@@ -1,0 +1,10 @@
+lib/
+build/
+training/data/
+training/*.ckpt
+training/*.ckpt.tmp
+training/*.npy
+training/*.log
+training/*_t.bin
+*.class
+__pycache__/
