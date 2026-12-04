@@ -10,8 +10,8 @@ jobs:
       - run: ./build.sh
       - name: smoke test (paint 5 sprites on the desktop JVM)
         run: |
-          javac -d build/test app/src/PixAI.java training/PixTest.java
-          java -cp build/test PixTest app/pix.bin 5 80 > build/test/out.txt
+          javac -d build/test app/src/PixAI.java training/PixTest2.java
+          java -cp build/test PixTest2 app/pix.bin 0 1000 80 3 > build/test/out.txt
           wc -l build/test/out.txt
       - uses: actions/upload-artifact@v4
         with: { name: PixelGarden, path: release/ }

@@ -1,9 +1,9 @@
 MIDlet-1: Pixel Garden, /icon.png, PixMidlet
 MIDlet-Name: Pixel Garden
 MIDlet-Vendor: Hark
-MIDlet-Version: 1.0.0
+MIDlet-Version: 2.0.0
 MIDlet-Icon: /icon.png
-MIDlet-Description: On-device pixel art AI painter
+MIDlet-Description: On-device pixel art AI painter v2
 MIDlet-Permissions-Opt: javax.microedition.io.Connector.file.write, javax.microedition.io.Connector.file.read
 MicroEdition-Profile: MIDP-2.0
 MicroEdition-Configuration: CLDC-1.1
